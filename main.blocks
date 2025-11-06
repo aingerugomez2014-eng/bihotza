@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="H5sLA;^x9[+i~v~2xP#{" x="0" y="0"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="controls_repeat_ext" id="(c@#2M^]s9R5?Lx58hRZ"><value name="TIMES"><shadow type="math_whole_number" id="_;h+ZUW#MaA1Y0Z77kQH"><field name="NUM">1e+38</field></shadow></value><statement name="DO"><block type="device_show_leds" id="q4a%DAg5Q!}e_0%k_hs!"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        # . # . # 
+        . # . # . 
+        . . # . .
+        `</field><next><block type="device_pause" id="E^d[Zr:$Cxbzg8xBc;.("><value name="pause"><shadow type="timePicker" id="AJ:l2=JqjRH,K%Z[^;av"><field name="ms">100</field></shadow></value><next><block type="basic_show_icon" id="[}weDTL+.8UlixIbmY{f"><field name="i">IconNames.SmallHeart</field><next><block type="device_pause" id="0mtX^+])G,CYh;CS0`Hl"><value name="pause"><shadow type="timePicker" id="B=7lh+UO!;Efh^LG(pbi"><field name="ms">100</field></shadow></value></block></next></block></next></block></next></block></statement></block></statement></block></xml>
